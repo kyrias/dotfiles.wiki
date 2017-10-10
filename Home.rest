@@ -1,0 +1,5 @@
+Welcome to the dotfiles wiki! foo_
+
+`test <https://google.com>`_
+
+.. _foo: https://google.com
